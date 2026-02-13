@@ -20,14 +20,14 @@ async fn main() -> anyhow::Result<()> {
     // TODO: add cli parsing through `config.rs`
     let command_line_args: FRadarArgs = FRadarArgs {
         origin: Position {
-            lat: 37.6191,
-            long: -122.3816,
+            lat: 40.4240,
+            long: -86.9290,
         },
         radius: 50.0,
 
         starting_origin: Position {
-            lat: 37.6191,
-            long: -122.3816,
+            lat: 40.4240,
+            long: -86.9290,
         },
 
         data_interval: Duration::from_millis((1.0 / 1.0 * 1000.0) as u64),
